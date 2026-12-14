@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- Source for twitter-banner.png (1500x500). Render with headless Chrome; see README.md. -->
+<html><head><meta charset="utf-8"><style>
+  html,body{margin:0;width:1500px;height:500px;overflow:hidden}
+  body{background:#011A42;position:relative;font-family:"Avenir Next","Avenir","Helvetica Neue",Arial,sans-serif}
+  .glow{position:absolute;inset:0;background:radial-gradient(ellipse 60% 90% at 50% 50%,rgba(6,101,221,.22),rgba(1,26,66,0) 70%)}
+  svg.net{position:absolute;inset:0}
+  .center{position:absolute;left:0;right:0;top:92px;display:flex;flex-direction:column;align-items:center}
+  .center img{width:560px;display:block}
+  .rule{width:120px;height:3px;background:#0665DD;margin:30px 0 24px;border-radius:2px}
+  .tag{color:#E6ECF5;font-size:25px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+  .tag b{color:#4A9BFF;font-weight:700}
+</style></head><body>
+  <div class="glow"></div>
+  <!-- Faint network motif on the right edge, echoing the nodes in the M. Kept off the
+       bottom-left, where the avatar overlaps the header. -->
+  <svg class="net" viewBox="0 0 1500 500" width="1500" height="500">
+    <g stroke="#0665DD" stroke-width="3" opacity=".35" fill="none">
+      <path d="M1180 90 L1290 170 L1410 120 L1480 230 L1360 300 L1290 170 M1360 300 L1440 400"/>
+      <path d="M260 80 L150 150 L60 90 M150 150 L200 250"/>
+    </g>
+    <g fill="#0665DD" opacity=".5">
+      <circle cx="1180" cy="90" r="9"/><circle cx="1290" cy="170" r="12"/><circle cx="1410" cy="120" r="8"/>
+      <circle cx="1480" cy="230" r="10"/><circle cx="1360" cy="300" r="12"/><circle cx="1440" cy="400" r="8"/>
+      
+      <circle cx="260" cy="80" r="8"/><circle cx="150" cy="150" r="11"/><circle cx="60" cy="90" r="7"/><circle cx="200" cy="250" r="8"/>
+    </g>
+  </svg>
+  <div class="center">
+    <img src="_lockup-tight.svg" alt="MAITRI">
+    <div class="rule"></div>
+    <div class="tag"><b>M</b>edical <b>AI</b> for <b>T</b>ranslational <b>R</b>esearch &amp; <b>I</b>nnovation</div>
+  </div>
+</body></html>
