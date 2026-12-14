@@ -5,25 +5,25 @@
   body{background:#011A42;position:relative;font-family:"Avenir Next","Avenir","Helvetica Neue",Arial,sans-serif}
   .glow{position:absolute;inset:0;background:radial-gradient(ellipse 60% 90% at 50% 50%,rgba(6,101,221,.22),rgba(1,26,66,0) 70%)}
   svg.net{position:absolute;inset:0}
-  .center{position:absolute;left:0;right:0;top:92px;display:flex;flex-direction:column;align-items:center}
-  .center img{width:560px;display:block}
-  .rule{width:120px;height:3px;background:#0665DD;margin:30px 0 24px;border-radius:2px}
-  .tag{color:#E6ECF5;font-size:25px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+  .center{position:absolute;left:0;right:0;top:62px;display:flex;flex-direction:column;align-items:center}
+  .center img{width:600px;display:block}
+  .rule{width:140px;height:4px;background:#0665DD;margin:28px 0 22px;border-radius:2px}
+  .tag{color:#F2F5FA;font-size:39px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;white-space:nowrap}
   .tag b{color:#4A9BFF;font-weight:700}
 </style></head><body>
   <div class="glow"></div>
-  <!-- Faint network motif on the right edge, echoing the nodes in the M. Kept off the
-       bottom-left, where the avatar overlaps the header. -->
+  <!-- Faint network motif in the corners, echoing the nodes in the M. Kept out of the
+       tagline's band and off the bottom-left, where the avatar overlaps the header. -->
   <svg class="net" viewBox="0 0 1500 500" width="1500" height="500">
     <g stroke="#0665DD" stroke-width="3" opacity=".35" fill="none">
-      <path d="M1180 90 L1290 170 L1410 120 L1480 230 L1360 300 L1290 170 M1360 300 L1440 400"/>
-      <path d="M260 80 L150 150 L60 90 M150 150 L200 250"/>
+      <path d="M1190 50 L1300 120 L1420 70 L1485 160 L1300 120"/>
+      <path d="M1290 360 L1400 420 L1470 340 L1400 420 L1360 485"/>
+      <path d="M250 50 L150 110 L50 60 M150 110 L110 175"/>
     </g>
     <g fill="#0665DD" opacity=".5">
-      <circle cx="1180" cy="90" r="9"/><circle cx="1290" cy="170" r="12"/><circle cx="1410" cy="120" r="8"/>
-      <circle cx="1480" cy="230" r="10"/><circle cx="1360" cy="300" r="12"/><circle cx="1440" cy="400" r="8"/>
-      
-      <circle cx="260" cy="80" r="8"/><circle cx="150" cy="150" r="11"/><circle cx="60" cy="90" r="7"/><circle cx="200" cy="250" r="8"/>
+      <circle cx="1190" cy="50" r="9"/><circle cx="1300" cy="120" r="12"/><circle cx="1420" cy="70" r="8"/><circle cx="1485" cy="160" r="9"/>
+      <circle cx="1290" cy="360" r="9"/><circle cx="1400" cy="420" r="12"/><circle cx="1470" cy="340" r="8"/><circle cx="1360" cy="485" r="7"/>
+      <circle cx="250" cy="50" r="8"/><circle cx="150" cy="110" r="11"/><circle cx="50" cy="60" r="7"/><circle cx="110" cy="175" r="8"/>
     </g>
   </svg>
   <div class="center">
